@@ -1,0 +1,223 @@
+[
+  {
+    "customer_id": "CUST001",
+    "first_name": "Amit",
+    "last_name": "Sharma",
+    "email": "amit.sharma@gmail.com",
+    "phone": "9876543210",
+    "address": "Delhi, India",
+    "date_of_birth": "1990-05-12",
+    "account_balance": 1500.75,
+    "created_at": "2024-01-01T10:00:00"
+  },
+  {
+    "customer_id": "CUST002",
+    "first_name": "Priya",
+    "last_name": "Verma",
+    "email": "priya.verma@gmail.com",
+    "phone": "9123456780",
+    "address": "Mumbai, India",
+    "date_of_birth": "1992-08-22",
+    "account_balance": 2300.50,
+    "created_at": "2024-01-02T11:00:00"
+  },
+  {
+    "customer_id": "CUST003",
+    "first_name": "Rahul",
+    "last_name": "Mehta",
+    "email": "rahul.mehta@gmail.com",
+    "phone": "9988776655",
+    "address": "Ahmedabad, India",
+    "date_of_birth": "1988-02-14",
+    "account_balance": 500.00,
+    "created_at": "2024-01-03T09:30:00"
+  },
+  {
+    "customer_id": "CUST004",
+    "first_name": "Sneha",
+    "last_name": "Reddy",
+    "email": "sneha.reddy@gmail.com",
+    "phone": "9001122334",
+    "address": "Hyderabad, India",
+    "date_of_birth": "1995-07-18",
+    "account_balance": 1200.20,
+    "created_at": "2024-01-04T08:20:00"
+  },
+  {
+    "customer_id": "CUST005",
+    "first_name": "Vikram",
+    "last_name": "Singh",
+    "email": "vikram.singh@gmail.com",
+    "phone": "9812345678",
+    "address": "Jaipur, India",
+    "date_of_birth": "1985-11-11",
+    "account_balance": 3000.00,
+    "created_at": "2024-01-05T07:45:00"
+  },
+  {
+    "customer_id": "CUST006",
+    "first_name": "Neha",
+    "last_name": "Kapoor",
+    "email": "neha.kapoor@gmail.com",
+    "phone": "9898989898",
+    "address": "Chandigarh, India",
+    "date_of_birth": "1993-03-09",
+    "account_balance": 1800.60,
+    "created_at": "2024-01-06T06:30:00"
+  },
+  {
+    "customer_id": "CUST007",
+    "first_name": "Arjun",
+    "last_name": "Nair",
+    "email": "arjun.nair@gmail.com",
+    "phone": "9776655443",
+    "address": "Kochi, India",
+    "date_of_birth": "1991-09-25",
+    "account_balance": 750.10,
+    "created_at": "2024-01-07T12:10:00"
+  },
+  {
+    "customer_id": "CUST008",
+    "first_name": "Kavya",
+    "last_name": "Iyer",
+    "email": "kavya.iyer@gmail.com",
+    "phone": "9765432109",
+    "address": "Chennai, India",
+    "date_of_birth": "1994-06-30",
+    "account_balance": 980.00,
+    "created_at": "2024-01-08T13:00:00"
+  },
+  {
+    "customer_id": "CUST009",
+    "first_name": "Rohan",
+    "last_name": "Das",
+    "email": "rohan.das@gmail.com",
+    "phone": "9654321789",
+    "address": "Kolkata, India",
+    "date_of_birth": "1989-12-05",
+    "account_balance": 410.40,
+    "created_at": "2024-01-09T14:20:00"
+  },
+  {
+    "customer_id": "CUST010",
+    "first_name": "Anjali",
+    "last_name": "Gupta",
+    "email": "anjali.gupta@gmail.com",
+    "phone": "9543218765",
+    "address": "Lucknow, India",
+    "date_of_birth": "1996-01-15",
+    "account_balance": 2200.00,
+    "created_at": "2024-01-10T15:45:00"
+  },
+  {
+    "customer_id": "CUST011",
+    "first_name": "Manish",
+    "last_name": "Yadav",
+    "email": "manish.yadav@gmail.com",
+    "phone": "9432109876",
+    "address": "Patna, India",
+    "date_of_birth": "1987-04-19",
+    "account_balance": 1300.75,
+    "created_at": "2024-01-11T16:10:00"
+  },
+  {
+    "customer_id": "CUST012",
+    "first_name": "Pooja",
+    "last_name": "Bansal",
+    "email": "pooja.bansal@gmail.com",
+    "phone": "9321098765",
+    "address": "Noida, India",
+    "date_of_birth": "1993-10-02",
+    "account_balance": 2750.30,
+    "created_at": "2024-01-12T17:30:00"
+  },
+  {
+    "customer_id": "CUST013",
+    "first_name": "Suresh",
+    "last_name": "Patel",
+    "email": "suresh.patel@gmail.com",
+    "phone": "9210987654",
+    "address": "Surat, India",
+    "date_of_birth": "1984-07-07",
+    "account_balance": 890.00,
+    "created_at": "2024-01-13T18:25:00"
+  },
+  {
+    "customer_id": "CUST014",
+    "first_name": "Divya",
+    "last_name": "Menon",
+    "email": "divya.menon@gmail.com",
+    "phone": "9109876543",
+    "address": "Bangalore, India",
+    "date_of_birth": "1997-05-21",
+    "account_balance": 1450.90,
+    "created_at": "2024-01-14T19:00:00"
+  },
+  {
+    "customer_id": "CUST015",
+    "first_name": "Karan",
+    "last_name": "Malhotra",
+    "email": "karan.malhotra@gmail.com",
+    "phone": "9098765432",
+    "address": "Delhi, India",
+    "date_of_birth": "1990-03-17",
+    "account_balance": 1999.99,
+    "created_at": "2024-01-15T20:10:00"
+  },
+  {
+    "customer_id": "CUST016",
+    "first_name": "Meera",
+    "last_name": "Joshi",
+    "email": "meera.joshi@gmail.com",
+    "phone": "8987654321",
+    "address": "Pune, India",
+    "date_of_birth": "1992-12-11",
+    "account_balance": 670.45,
+    "created_at": "2024-01-16T21:30:00"
+  },
+  {
+    "customer_id": "CUST017",
+    "first_name": "Deepak",
+    "last_name": "Chauhan",
+    "email": "deepak.chauhan@gmail.com",
+    "phone": "8876543210",
+    "address": "Bhopal, India",
+    "date_of_birth": "1986-09-09",
+    "account_balance": 300.00,
+    "created_at": "2024-01-17T22:00:00"
+  },
+  {
+    "customer_id": "CUST018",
+    "first_name": "Isha",
+    "last_name": "Khan",
+    "email": "isha.khan@gmail.com",
+    "phone": "8765432109",
+    "address": "Indore, India",
+    "date_of_birth": "1998-06-14",
+    "account_balance": 850.80,
+    "created_at": "2024-01-18T23:10:00"
+  },
+  {
+    "customer_id": "CUST019",
+    "first_name": "Nikhil",
+    "last_name": "Saxena",
+    "email": "nikhil.saxena@gmail.com",
+    "phone": "8654321098",
+    "address": "Ghaziabad, India",
+    "date_of_birth": "1991-11-23",
+    "account_balance": 1120.00,
+    "created_at": "2024-01-19T09:00:00"
+  },
+  {
+    "customer_id": "CUST020",
+    "first_name": "Ritika",
+    "last_name": "Agarwal",
+    "email": "ritika.agarwal@gmail.com",
+    "phone": "8543210987",
+    "address": "Kanpur, India",
+    "date_of_birth": "1995-08-08",
+    "account_balance": 2100.10,
+    "created_at": "2024-01-20T10:20:00"
+  }
+]
+
